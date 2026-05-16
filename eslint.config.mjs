@@ -11,6 +11,13 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
   ]),
+  // Long-form legal / marketing copy uses typographic quotes and apostrophes in JSX text.
+  {
+    files: ["src/app/**/*.jsx"],
+    rules: {
+      "react/no-unescaped-entities": "off",
+    },
+  },
 ]);
 
 export default eslintConfig;

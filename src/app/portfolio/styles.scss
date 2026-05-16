@@ -1,0 +1,44 @@
+/* Portfolio route — case studies use global `styles.scss` portfolio blocks */
+
+/* ============================================
+   PAGE INTRO (sub pages)
+   ============================================ */
+.page-intro {
+  padding: clamp(50px, 7vw, 90px) 0 clamp(50px, 6vw, 80px);
+  border-bottom: 1px solid var(--rule);
+  position: relative;
+  z-index: 2;
+}
+.page-intro__crumb {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--violet);
+  margin-bottom: 20px;
+}
+.page-intro__title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(42px, 6vw, 80px);
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+  margin-bottom: 28px;
+  max-width: 16ch;
+}
+.page-intro__title em {
+  font-style: italic;
+  color: var(--violet);
+}
+.page-intro__title--stacked {
+  max-width: none;
+  line-height: 1.08;
+}
+.page-intro__lede {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(18px, 1.6vw, 22px);
+  line-height: 1.5;
+  color: var(--ink-soft);
+  max-width: calc(60ch * 1.14);
+}

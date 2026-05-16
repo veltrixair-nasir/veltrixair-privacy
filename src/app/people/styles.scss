@@ -1,0 +1,198 @@
+/* People route — page-local from people.html */
+
+/* ============================================
+   PAGE INTRO (sub pages)
+   ============================================ */
+.page-intro {
+  padding: clamp(50px, 7vw, 90px) 0 clamp(50px, 6vw, 80px);
+  border-bottom: 1px solid var(--rule);
+  position: relative;
+  z-index: 2;
+}
+.page-intro__crumb {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--violet);
+  margin-bottom: 20px;
+}
+.page-intro__title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(42px, 6vw, 80px);
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+  margin-bottom: 28px;
+  max-width: 16ch;
+}
+.page-intro__title em {
+  font-style: italic;
+  color: var(--violet);
+}
+.page-intro__title--stacked {
+  max-width: none;
+  line-height: 1.08;
+}
+.page-intro__lede {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(18px, 1.6vw, 22px);
+  line-height: 1.5;
+  color: var(--ink-soft);
+  max-width: calc(60ch * 1.14);
+}
+
+/* ============================================
+   ABOUT — leadership cards
+   ============================================ */
+.leader-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+.leader {
+  display: flex;
+  flex-direction: column;
+}
+.leader__portrait {
+  aspect-ratio: 4 / 5;
+  background: linear-gradient(135deg, var(--mist), var(--lavender));
+  border-radius: 4px;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+}
+.leader__portrait svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.leader__name {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 22px;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+.leader__role {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--violet);
+  margin-bottom: 14px;
+}
+.leader__bio {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+@media (max-width: 800px) { .leader-grid { grid-template-columns: 1fr; } }
+
+/* ============================================
+   PEOPLE / CULTURE
+   ============================================ */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.value {
+  background: var(--pearl);
+  padding: 44px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.value__no {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 32px;
+  color: var(--orchid);
+  line-height: 1;
+}
+.value__title { font-family: var(--font-display); font-weight: 500; font-size: 24px; letter-spacing: -0.01em; }
+.value__desc { font-size: 14.5px; line-height: 1.6; color: var(--ink-soft); }
+@media (max-width: 700px) { .values-grid { grid-template-columns: 1fr; } }
+
+.career-list { display: flex; flex-direction: column; }
+.career {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 24px;
+  padding: 28px 0;
+  border-top: 1px solid var(--rule);
+  align-items: center;
+  transition: 0.3s var(--ease);
+}
+.career:last-child { border-bottom: 1px solid var(--rule); }
+.career:hover { padding-left: 16px; }
+.career__title { font-family: var(--font-display); font-weight: 500; font-size: 19px; letter-spacing: -0.01em; }
+.career__type, .career__loc {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.career__btn {
+  padding: 8px 18px;
+  border: 1px solid var(--rule);
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--violet);
+  transition: 0.2s var(--ease);
+}
+.career:hover .career__btn { background: var(--violet); color: var(--pearl); border-color: var(--violet); }
+@media (max-width: 700px) {
+  .career { grid-template-columns: 1fr; gap: 6px; padding: 20px 0; }
+  .career__btn { justify-self: start; margin-top: 8px; }
+}
+.section.section--alt {
+  background: rgba(239, 230, 248, 0.4);
+}
+
+/* People page CTA — stacked layout + light buttons on gradient */
+.people-root .cta-band__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 720px;
+}
+.people-root .cta-band__inner > p {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(17px, 1.8vw, 20px);
+  line-height: 1.55;
+  color: rgba(250, 246, 252, 0.82);
+  margin: 0;
+}
+.people-root .cta-band__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 8px;
+}
+.people-root .cta-band .btn--white {
+  background: var(--pearl);
+  color: var(--regal);
+  border-color: transparent;
+}
+.people-root .cta-band .btn--white:hover {
+  background: var(--white);
+  color: var(--ink);
+}
+.people-root .cta-band .btn--ghost-white {
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  color: var(--pearl);
+  background: transparent;
+}
+.people-root .cta-band .btn--ghost-white:hover {
+  border-color: var(--pearl);
+  background: rgba(255, 255, 255, 0.08);
+}
