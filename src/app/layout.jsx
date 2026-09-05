@@ -11,6 +11,9 @@ export const metadata = {
     icon:
       "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='none' stroke='%236B2FB5' stroke-width='2'/><circle cx='16' cy='16' r='6' fill='%236B2FB5'/></svg>",
   },
+  verification: {
+    google: "SrO3cqIppCUha_xo8UmvkI8Tn6ihRVKXzDKNRpxIpfY",
+  },
 };
 
 export default function RootLayout({ children }) {
